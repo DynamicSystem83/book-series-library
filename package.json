@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "gunicorn --chdir backend app:app"
+  },
+  "engines": {
+    "node": "20.x",
+    "python": "3.11.x"
+  }
+}
